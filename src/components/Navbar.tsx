@@ -77,7 +77,7 @@ export default function Navbar() {
           <div style={{ display: 'flex', alignItems: 'center', cursor: 'pointer' }}
             onClick={() => handleNavClick('#home')}>
             <img
-              src="/images/logo-chengsheng.png"
+              src="/images/logo-icon-clean.png"
               alt="PowerCore Logo"
               style={{ height: '40px', width: 'auto', objectFit: 'contain' }}
             />
