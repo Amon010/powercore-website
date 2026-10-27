@@ -1,6 +1,6 @@
 import { useState, useRef } from 'react'
 import emailjs from '@emailjs/browser'
-import { Mail, Phone, MapPin, Send, CheckCircle, Building2 } from 'lucide-react'
+import { Mail, Phone, MapPin, Send, CheckCircle, Building2, QrCode } from 'lucide-react'
 import { useI18n } from '../i18n/I18nProvider'
 
 type FormData = {
@@ -249,6 +249,75 @@ export default function Contact() {
                   {item}
                 </div>
               ))}
+            </div>
+
+            {/* 扫码联系 — 微信 / WhatsApp 二维码 */}
+            <div style={{
+              padding: '24px',
+              background: 'rgba(22, 37, 64, 0.5)',
+              border: '1px solid rgba(30,60,106,0.4)',
+              borderRadius: '16px',
+            }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '6px' }}>
+                <QrCode size={18} color='#00c8e0' />
+                <div style={{ fontSize: '14px', fontWeight: 700, color: '#f0f4ff' }}>
+                  {t.contact.qr.title}
+                </div>
+              </div>
+              <div style={{ fontSize: '12px', color: '#8ea8cc', marginBottom: '16px', lineHeight: 1.6 }}>
+                {t.contact.qr.desc}
+              </div>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px' }}>
+                {[
+                  { img: '/images/qr-wechat.png', label: t.contact.qr.wechat, color: '#07c160', rgb: '7,193,96' },
+                  { img: '/images/qr-whatsapp.png', label: t.contact.qr.whatsapp, color: '#25d366', rgb: '37,211,102' },
+                ].map(qr => (
+                  <div key={qr.label} style={{ textAlign: 'center' }}>
+                    <div style={{
+                      background: '#fff',
+                      borderRadius: '12px',
+                      padding: '8px',
+                      border: `1px solid rgba(${qr.rgb}, 0.4)`,
+                      transition: 'transform 0.2s, border-color 0.2s',
+                    }}
+                      onMouseEnter={e => {
+                        e.currentTarget.style.transform = 'translateY(-3px)'
+                        e.currentTarget.style.borderColor = qr.color
+                      }}
+                      onMouseLeave={e => {
+                        e.currentTarget.style.transform = 'translateY(0)'
+                        e.currentTarget.style.borderColor = `rgba(${qr.rgb}, 0.4)`
+                      }}
+                    >
+                      <img
+                        src={qr.img}
+                        alt={`${qr.label} QR code — PowerCore Energy / semibattery.com`}
+                        loading="lazy"
+                        style={{ width: '100%', height: 'auto', display: 'block', borderRadius: '6px' }}
+                      />
+                    </div>
+                    <div style={{
+                      marginTop: '8px',
+                      fontSize: '12px',
+                      fontWeight: 600,
+                      color: qr.color,
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '5px',
+                    }}>
+                      <span style={{
+                        display: 'inline-block',
+                        width: '7px',
+                        height: '7px',
+                        borderRadius: '50%',
+                        background: qr.color,
+                      }} />
+                      {qr.label}
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
 

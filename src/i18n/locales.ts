@@ -184,6 +184,12 @@ const zh = {
       title: '我们承诺',
       items: ['24小时内专人回复', '免费寄送产品样品', '定制方案 7 天出稿', '全程一对一服务'],
     },
+    qr: {
+      title: '扫码直接联系',
+      desc: '微信 / WhatsApp 扫码，与客户经理即时沟通',
+      wechat: '微信',
+      whatsapp: 'WhatsApp',
+    },
     form: {
       name: '您的姓名 *',
       namePh: '请输入姓名',
@@ -394,6 +400,12 @@ const en: Translations = {
       title: 'Our Promise',
       items: ['Dedicated response within 24 hours', 'Free product samples', 'Custom design draft in 7 days', 'One-on-one full-process service'],
     },
+    qr: {
+      title: 'Scan to Connect',
+      desc: 'Scan with WeChat or WhatsApp to chat with our account manager instantly',
+      wechat: 'WeChat',
+      whatsapp: 'WhatsApp',
+    },
     form: {
       name: 'Your Name *',
       namePh: 'Enter your name',
@@ -603,6 +615,12 @@ const ja: Translations = {
     promise: {
       title: 'お約束',
       items: ['24時間以内に専任担当者がご返信', '無料サンプル発送', 'カスタムデザイン7日納品', '担当者による一貫サポート'],
+    },
+    qr: {
+      title: 'QRコードでスキャン',
+      desc: 'WeChat / WhatsApp でスキャンし、担当者と直接チャット',
+      wechat: 'WeChat（微信）',
+      whatsapp: 'WhatsApp',
     },
     form: {
       name: 'お名前 *',
