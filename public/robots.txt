@@ -1,3 +1,26 @@
+# semibattery.com — PowerCore Energy
+# 显式放行中文搜索引擎（防上游托管规则误伤）
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Baiduspider-image
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: HaosouSpider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
 User-agent: *
 Allow: /
 
