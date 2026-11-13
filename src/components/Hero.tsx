@@ -4,8 +4,8 @@ import { useI18n } from '../i18n/I18nProvider'
 
 /* 轮播图片列表 */
 const carouselImages = [
-  '/images/hero-product.png',
-  '/images/product-lineup.png',
+  '/images/hero-product.webp',
+  '/images/product-lineup.webp',
 ]
 
 export default function Hero() {
