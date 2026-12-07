@@ -30,7 +30,7 @@ const zh = {
     title1: '新一代',
     title2: '半固态移动电源',
     title3: '专业B2B供应商',
-    desc: 'semibattery.com 是 PowerCore Energy（成晟新能源）官方B2B采购平台。公司成立于2000年，专注半固态锂电池技术研发，为全球经销商、集成商提供',
+    desc: 'semibattery.com 是 PowerCore Energy（成晟新能源）官方B2B采购平台。作为半固态移动电源厂家与源头工厂，公司成立于2000年，专注半固态锂电池技术研发，为全球经销商、集成商提供',
     descHighlight: '高安全性、长续航、定制化',
     descAfter: '的移动电源解决方案。14款CSI系列产品，3,000–50,000 mAh，全系通过新3C/PSE/CE认证，支持 Qi2.0/Qi2.2 无线充电，OEM/ODM 定制最小起订1,000件。',
     btnProducts: '查看产品系列',
@@ -56,7 +56,7 @@ const zh = {
   about: {
     tag: 'About Us',
     title: '关于我们',
-    desc: '深圳市成晟新能源技术有限公司（semibattery.com / PowerCore Energy）成立于2000年，是一家专注于半固态锂电池技术研发、生产与销售的高科技企业。产品涵盖移动电源、控制板、便携储能系统、节能照明及数码周边产品，拥有20多项核心专利技术，广泛应用于LED照明、移动电源、智能家居及储能电池组领域。半固态电解质技术相比传统液态锂电，热失控风险降低30%以上，能量密度高达350 Wh/kg。',
+    desc: '深圳市成晟新能源技术有限公司（semibattery.com / PowerCore Energy）成立于2000年，是一家专注于半固态锂电池技术研发、生产与销售的高科技企业，为全球客户提供半固态锂电池充电宝 OEM/ODM 定制服务。产品涵盖移动电源、控制板、便携储能系统、节能照明及数码周边产品，拥有20多项核心专利技术，广泛应用于LED照明、移动电源、智能家居及储能电池组领域。半固态电解质技术相比传统液态锂电，热失控风险降低30%以上，能量密度高达350 Wh/kg。',
     stats: [
       { value: '25年+', label: '行业深耕', desc: '专注新能源领域' },
       { value: '20+', label: '核心专利技术', desc: '半固态电芯自主研发' },
@@ -77,7 +77,7 @@ const zh = {
   products: {
     tag: 'Product Center',
     title: '产品中心',
-    desc: '成晟 CSI 系列半固态移动电源，涵盖 14 款产品，从 5000mAh 到 20000mAh 多种容量规格，支持有线+无线双模快充。全系通过 Qi2.0/Qi2.2 无线充电认证，支持 OEM/ODM 定制。',
+    desc: '成晟 CSI 系列半固态移动电源，涵盖 14 款产品，从 5000mAh 到 20000mAh 多种容量规格，支持有线+无线双模快充。作为磁吸充电宝代工厂，全系通过 Qi2.0/Qi2.2 无线充电认证，支持 OEM/ODM 定制与贴牌生产。',
     specTitle: '技术规格',
     btnQuote: '立即询价',
     btnSample: '申请样品',
@@ -157,7 +157,7 @@ const zh = {
       },
       {
         title: '全球认证体系',
-        desc: '产品通过 CE、FCC、RoHS、UN38.3、IEC 62133 等主流国际认证，无缝进入欧美、东南亚市场，降低客户合规成本。',
+        desc: '产品通过 CE、FCC、RoHS、UN38.3、IEC 62133 等主流国际认证，含国标新3C与日本 PSE 认证，可合规出口日本市场，降低客户合规成本。',
       },
       {
         title: '敏捷供应链',
@@ -246,7 +246,7 @@ const en: Translations = {
     title1: 'Next-Gen',
     title2: 'Semi-Solid Power Banks',
     title3: 'Professional B2B Supplier',
-    desc: 'semibattery.com is the official B2B sourcing portal of PowerCore Energy (Shenzhen Chengsheng New Energy Technology Co., Ltd.), founded in 2000. We specialize in semi-solid lithium battery R&D, offering global distributors and OEM buyers',
+    desc: 'semibattery.com is the official B2B sourcing portal of PowerCore Energy (Shenzhen Chengsheng New Energy Technology Co., Ltd.), founded in 2000. As a semi-solid state power bank OEM manufacturer, we specialize in semi-solid lithium battery R&D, offering global distributors and OEM buyers',
     descHighlight: 'high safety, long endurance, and fully customizable',
     descAfter: ' power bank solutions. 14 CSI-series models, 3,000–50,000 mAh, CE/CCC/PSE/IEC 62133 certified, Qi2.0/Qi2.2 wireless charging, MOQ from 1,000 pcs.',
     btnProducts: 'View Product Series',
@@ -272,7 +272,7 @@ const en: Translations = {
   about: {
     tag: 'About Us',
     title: 'About Us',
-    desc: 'semibattery.com — Shenzhen Chengsheng New Energy Technology Co., Ltd. (PowerCore Energy), established in 2000, is a high-tech manufacturer dedicated to semi-solid lithium battery R&D and OEM/ODM production. Our CSI series power banks feature semi-solid electrolyte cells with energy density up to 350 Wh/kg — over 30% higher than conventional liquid lithium cells. Products hold CE, CCC (新3C), PSE, IEC 62133, and UN38.3 certifications, and cover 3,000–50,000 mAh with Qi2.0/Qi2.2 wireless charging support.',
+    desc: 'semibattery.com — Shenzhen Chengsheng New Energy Technology Co., Ltd. (PowerCore Energy), established in 2000, is a high-tech manufacturer and semi-solid lithium power bank supplier in China dedicated to R&D and OEM/ODM production. Our CSI series power banks feature semi-solid electrolyte cells with energy density up to 350 Wh/kg — over 30% higher than conventional liquid lithium cells. Products hold CE, CCC (新3C), PSE, IEC 62133, and UN38.3 certifications, and cover 3,000–50,000 mAh with Qi2.0/Qi2.2 wireless charging support.',
     stats: [
       { value: '25+ Yrs', label: 'Industry Experience', desc: 'Focused on new energy' },
       { value: '20+', label: 'Core Patents', desc: 'Self-developed semi-solid cells' },
@@ -293,7 +293,7 @@ const en: Translations = {
   products: {
     tag: 'Product Center',
     title: 'Product Center',
-    desc: 'Chengsheng CSI series semi-solid power banks — 14 models from 5000mAh to 20000mAh, supporting wired + wireless dual fast charging with Qi2.0/Qi2.2 certification. Full OEM/ODM customization available.',
+    desc: 'Chengsheng CSI series semi-solid power banks — 14 models from 5000mAh to 20000mAh, supporting wired + wireless dual fast charging. As a Qi2.2 certified magnetic power bank factory, we offer full OEM/ODM customization and private-label production.',
     specTitle: 'Specifications',
     btnQuote: 'Get Quote',
     btnSample: 'Request Sample',
@@ -369,11 +369,11 @@ const en: Translations = {
       },
       {
         title: 'Flexible Customization',
-        desc: 'Full OEM/ODM customization: appearance, capacity, charging protocols, and brand logos can all be configured on demand. Exclusive product designs ready in 7 days.',
+        desc: 'Full OEM/ODM customization: appearance, capacity, charging protocols, and brand logos can all be configured on demand, with a low MOQ of 1,000 pcs for custom logo orders. Exclusive product designs ready in 7 days.',
       },
       {
         title: 'Global Certification',
-        desc: 'Products certified by CE, FCC, RoHS, UN38.3, IEC 62133 and more. Seamless entry to European, American, and Southeast Asian markets, reducing compliance costs.',
+        desc: 'Products certified by CE, FCC, RoHS, UN38.3, IEC 62133 and more, including CCC (China) and PSE (Japan). As a PSE certified power bank manufacturer, we ensure seamless entry to Japanese, European, and American markets, reducing compliance costs.',
       },
       {
         title: 'Agile Supply Chain',
@@ -462,7 +462,7 @@ const ja: Translations = {
     title1: '次世代',
     title2: '半固体モバイルバッテリー',
     title3: 'B2B専門サプライヤー',
-    desc: '深セン市成晟新能源は2000年に設立され、半固体リチウム電池技術の研究開発に特化し、世界中の代理店・インテグレーターに',
+    desc: '深セン市成晟新能源は2000年に設立された半固体モバイルバッテリーのOEM中国メーカーです。半固体リチウム電池技術の研究開発に特化し、世界中の代理店・インテグレーターに',
     descHighlight: '高安全性・長時間駆動・カスタマイズ可能な',
     descAfter: 'モバイルバッテリーソリューションを提供。全製品Qi2.0/Qi2.2無線充電認証取得、OEM/ODMサービス対応。',
     btnProducts: '製品シリーズを見る',
@@ -488,7 +488,7 @@ const ja: Translations = {
   about: {
     tag: 'About Us',
     title: '会社概要',
-    desc: '深セン市成晟新能源技術有限公司は2000年に設立され、半固体リチウム電池技術の研究開発、生産、販売に特化するハイテク企業です。製品ラインナップにはモバイルバッテリー、制御基板、ポータブル蓄電システム、省エネ照明、デジタル周辺機器が含まれ、20以上のコア特許技術を保有し、LED照明、モバイル電源、スマートホーム、蓄電池パック分野で広く応用されています。',
+    desc: '深セン市成晟新能源技術有限公司（semibattery.com / PowerCore Energy）は2000年に設立され、半固体リチウム電池技術の研究開発、生産、販売に特化するハイテク企業です。半固体リチウム電池モバイルバッテリーのサプライヤーとして、OEM/ODM生産にも対応しています。製品ラインナップにはモバイルバッテリー、制御基板、ポータブル蓄電システム、省エネ照明、デジタル周辺機器が含まれ、20以上のコア特許技術を保有し、LED照明、モバイル電源、スマートホーム、蓄電池パック分野で広く応用されています。',
     stats: [
       { value: '25年+', label: '業界実績', desc: '新エネルギー分野に特化' },
       { value: '20+', label: 'コア特許技術', desc: '半固体セルを自社開発' },
@@ -509,7 +509,7 @@ const ja: Translations = {
   products: {
     tag: 'Product Center',
     title: '製品紹介',
-    desc: '成晟CSIシリーズ半固体モバイルバッテリー — 14モデル、5000mAhから20000mAhまで展開。有線・無線デュアル急速充電対応、Qi2.0/Qi2.2認証取得。OEM/ODMカスタマイズ全対応。',
+    desc: '成晟CSIシリーズ半固体モバイルバッテリー — 14モデル、5000mAhから20000mAhまで展開。有線・無線デュアル急速充電対応。Qi2.2認証マグネットモバイルバッテリーを含むOEM/ODMカスタマイズ全対応、ロゴ入り最小ロット1,000個から。',
     specTitle: '仕様',
     btnQuote: '見積依頼',
     btnSample: 'サンプル申請',
@@ -589,7 +589,7 @@ const ja: Translations = {
       },
       {
         title: 'グローバル認証取得',
-        desc: 'CE、FCC、RoHS、UN38.3、IEC 62133など主要国際認証を取得。欧米・東南アジア市場へのスムーズな参入を支援し、顧客のコンプライアンスコストを削減します。',
+        desc: 'CE、FCC、RoHS、UN38.3、IEC 62133に加え、中国新3C・日本PSE認証を取得したPSE認証モバイルバッテリー工場です。日本・欧米市場へのスムーズな参入を支援し、顧客のコンプライアンスコストを削減します。',
       },
       {
         title: '俊敏なサプライチェーン',
